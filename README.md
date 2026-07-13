@@ -4,11 +4,26 @@
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-orange?logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-red?logo=streamlit&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine-Learning-green)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success)](YOUR_STREAMLIT_APP_LINK)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success)](https://customer-churn-analysis-d5rqj8h7p2rmebqntjbhcf.streamlit.app/)
 
 An end-to-end Machine Learning project that predicts whether a telecom customer is likely to churn based on customer demographics, account details, and subscribed services.
 
 This project covers the complete Machine Learning pipeline including data preprocessing, exploratory data analysis (EDA), feature engineering, model training, evaluation, model serialization, and deployment using Streamlit.
+
+## 🌐 Live Demo
+
+🚀 **Try the application here:**
+
+https://https://customer-churn-analysis-d5rqj8h7p2rmebqntjbhcf.streamlit.app
+
+📂 Repository:
+
+https://github.com/parthchourasia4-maker/Customer-Churn-Analysis
+
+
+💼 LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN/
+
+🐙 GitHub: https://github.com/parthchourasia4-maker
 
 ---
 
@@ -58,6 +73,7 @@ Telecom Customer Churn/
 ├── app.py
 ├── customer_churn_model.pkl
 ├── scaler.pkl
+├── screenshots
 ├── model_columns.pkl
 ├── Customer_Churn_EDA_Report.pdf
 ├── requirements.txt
@@ -203,7 +219,10 @@ A detailed Exploratory Data Analysis report is included in this repository.
 - Final Conclusions
 
 📁 **File:** `Customer_Churn_EDA_Report.pdf`
+### 📥 Project Files
 
+- 📄 Customer_Churn_EDA_Report.pdf
+- 📓 Telecom_Customer_Churn_Prediction.ipynb
 ---
 
 # 📱 Streamlit Web Application
@@ -224,19 +243,42 @@ The application is designed to simulate a business-friendly dashboard for churn 
 
 # 📸 Project Screenshots
 
+## 📸 Project Screenshots
+
 ### 🏠 Home Page
 
-> *(Add a screenshot of the Streamlit home page here.)*
+![Home Page](screenshots/Home_Dashboard.png)
+
+The homepage displays the project overview, selected machine learning model, model accuracy, dataset information, and the complete ML pipeline.
+
+---
 
 ### 📝 Customer Input Form
 
-> *(Add a screenshot showing the customer details form.)*
+![Customer Input Form](screenshots/Customer_input_form.png)
+
+Users can enter customer demographic information, billing details, subscribed services, and account information to perform real-time churn prediction.
+
+---
 
 ### 📊 Prediction Dashboard
 
-> *(Add a screenshot displaying churn probability, risk level, and recommendations.)*
+![Prediction Dashboard](screenshots/Prediction_Dashboard.png)
+
+The dashboard displays:
+
+- Churn Probability
+- Customer Risk Level
+- Prediction Confidence
+- Suggested Business Actions
 
 ---
+
+### 💡 Prediction Explanation
+
+![Prediction Explanation](screenshots/Prediction_Explanation.png)
+
+The application also provides a short explanation describing why the model predicted a particular outcome based on important customer attributes.
 
 # ⚙️ Installation
 
